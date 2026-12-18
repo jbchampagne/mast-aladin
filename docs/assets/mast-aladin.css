@@ -1,50 +1,3 @@
-a {
-    /* STScI logo color */
-    color: #3e8ede !important;
-}
-
-div.prev-next-area > a.left-prev > div.prev-next-info > p.prev-next-title {
-    /* STScI logo color */
-    color: #3e8ede !important;
-}
-
-div.prev-next-area > a.right-next > div.prev-next-info > p.prev-next-title {
-    /* STScI logo color */
-    color: #3e8ede !important;
-}
-
-p.title.logo__title {
-    /* style "mast-aladin" in the top-left of the navbar */
-    font-size: 1.2em !important;
-    color: #00617e !important;
-}
-
-p.title.logo__title > span#app { 
-    /* make "aladin" name slightly bolder in the top-left "mast-aladin" in the navbar */
-    font-weight: 550 !important;
-}
-
-.navbar-brand {
-    img {
-        /* limit height of the STScI logo */
-        max-height: 1.7em !important;
-    }
-}
-
-
-a.no-click {
-    /* by default, sphinx renders images as links with the default target
-    set to the image URL. we'll use the "no-click" class to specify images 
-    that should never be treated as links. */
-    pointer-events: none;
-}
-
-img.outlined {
-    /* thin outline around an image in the pydata sphinx book
-    tip admonition header background. */
-    border: 3px solid #B4DBE8;
-}
-
 html[data-theme="light"] {
     --mast-heading: #182A32;
     --mast-main-link: #1C455A;
@@ -82,8 +35,63 @@ html[data-theme="dark"] {
     --pst-color-heading: #B4DBE8;
 }
 
+/* Navbar branding */
+p.title.logo__title {
+    /* style "mast-aladin" in the top-left of the navbar */
+    font-size: 1.2em !important;
+    color: var(--mast-main-link) !important;
+}
 
-/* Main-content links (white / dark page background) */
+p.title.logo__title > span#app {
+    /* make "aladin" slightly bolder in the top-left "mast-aladin" */
+    font-weight: 550 !important;
+}
+
+.navbar-brand {
+    img {
+        /* limit height of the STScI logo */
+        max-height: 1.7em !important;
+    }
+}
+
+a {
+    /* STScI logo color */
+    color: #3e8ede !important;
+}
+
+div.prev-next-area > a.left-prev > div.prev-next-info > p.prev-next-title {
+    /* STScI logo color */
+    color: #3e8ede !important;
+}
+
+div.prev-next-area > a.right-next > div.prev-next-info > p.prev-next-title {
+    /* STScI logo color */
+    color: #3e8ede !important;
+}
+
+
+.navbar-brand {
+    img {
+        /* limit height of the STScI logo */
+        max-height: 1.7em !important;
+    }
+}
+
+
+a.no-click {
+    /* by default, sphinx renders images as links with the default target
+    set to the image URL. we'll use the "no-click" class to specify images 
+    that should never be treated as links. */
+    pointer-events: none;
+}
+
+img.outlined {
+    /* thin outline around an image in the pydata sphinx book
+    tip admonition header background. */
+    border: 3px solid #B4DBE8;
+}
+
+/* Main-content links */
 a {
     color: var(--mast-main-link) !important;
     text-decoration: underline;
@@ -164,7 +172,6 @@ nav.bd-links a:hover,
     box-shadow: inset 3px 0 0 var(--mast-active-bar);
 }
 
-
 /* Headers */
 h1, h2, h3, h4, h5, h6 {
     color: var(--mast-heading) !important;
@@ -177,29 +184,8 @@ html[data-theme="light"] .bd-main,
 html[data-theme="light"] .bd-content,
 html[data-theme="light"] .bd-article-container,
 html[data-theme="light"] .bd-article {
-    background-color: #e4fdfe !important;
+    background-color: #eef6fa !important;
 }
-
-
-/* Navbar branding */
-p.title.logo__title {
-    /* style "mast-aladin" in the top-left of the navbar */
-    font-size: 1.2em !important;
-    color: var(--mast-main-link) !important;
-}
-
-p.title.logo__title > span#app {
-    /* make "aladin" slightly bolder in the top-left "mast-aladin" */
-    font-weight: 550 !important;
-}
-
-.navbar-brand {
-    img {
-        /* limit height of the STScI logo */
-        max-height: 1.7em !important;
-    }
-}
-
 
 /* Buttons */
 .btn,
