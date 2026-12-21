@@ -33,6 +33,7 @@ html[data-theme="dark"] {
     --pst-color-link: #F79940;
     --pst-color-link-hover: #FFC285;
     --pst-color-heading: #B4DBE8;
+    --pst-color-target: #24506A;
 }
 
 /* Navbar branding */
@@ -217,6 +218,11 @@ html[data-theme="dark"] .btn-primary {
     background-color: #B4DBE8 !important;
     border-color: #B4DBE8 !important;
     color: #182A32 !important;
+}
+
+button.copybtn {
+   /* Make sphinx-copybutton always visible (not just on hover) */
+   opacity: 1 !important;
 }
 
 
