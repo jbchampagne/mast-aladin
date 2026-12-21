@@ -155,6 +155,11 @@ nav.bd-links a:hover,
     text-decoration: underline;
 }
 
+html[data-theme] body,
+html[data-theme] .bd-container {
+    background-color: var(--mast-sidebar-bg) !important;
+}
+
 /* Section headings inside sidebars (e.g. "On this page") */
 .bd-sidebar-primary h1, .bd-sidebar-primary h2, .bd-sidebar-primary h3,
 .bd-sidebar-primary p.caption, .bd-sidebar-primary .caption-text,
