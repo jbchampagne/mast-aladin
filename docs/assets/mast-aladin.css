@@ -1,59 +1,3 @@
-html[data-theme="light"] {
-    --mast-heading: #182A32;
-    --mast-main-link: #1C455A;
-    --mast-main-link-hover: #AC5A1B;
-    --mast-sidebar-bg: #B4DBE8;
-    --mast-sidebar-link: #AC5A1B;
-    --mast-sidebar-link-hover: #7F3F0F;
-    --mast-sidebar-border: #1C455A;
-    --mast-active-bar: #00617e;
-    --mast-button-border: #1C455A;
-    --mast-focus: #1C455A;
-
-    --pst-color-primary: #1C455A;
-    --pst-color-link: #1C455A;
-    --pst-color-link-hover: #AC5A1B;
-    --pst-color-heading: #182A32;
-    --pst-color-border: #A2C5D1;
-}
-
-html[data-theme="dark"] {
-    --mast-heading: #b4dbe8;
-    --mast-main-link: #F79940;
-    --mast-main-link-hover: #FFC285;
-    --mast-sidebar-bg: #12303F;
-    --mast-sidebar-link: #F79940;
-    --mast-sidebar-link-hover: #FFC285;
-    --mast-sidebar-border: #24506A;
-    --mast-active-bar: #F79940;
-    --mast-button-border: #B4DBE8;
-    --mast-focus: #F79940;
-
-    --pst-color-primary: #A9CCE0;
-    --pst-color-link: #F79940;
-    --pst-color-link-hover: #FFC285;
-    --pst-color-heading: #B4DBE8;
-}
-
-/* Navbar branding */
-p.title.logo__title {
-    /* style "mast-aladin" in the top-left of the navbar */
-    font-size: 1.2em !important;
-    color: var(--mast-main-link) !important;
-}
-
-p.title.logo__title > span#app {
-    /* make "aladin" slightly bolder in the top-left "mast-aladin" */
-    font-weight: 550 !important;
-}
-
-.navbar-brand {
-    img {
-        /* limit height of the STScI logo */
-        max-height: 1.7em !important;
-    }
-}
-
 a {
     /* STScI logo color */
     color: #3e8ede !important;
@@ -69,6 +13,16 @@ div.prev-next-area > a.right-next > div.prev-next-info > p.prev-next-title {
     color: #3e8ede !important;
 }
 
+p.title.logo__title {
+    /* style "mast-aladin" in the top-left of the navbar */
+    font-size: 1.2em !important;
+    color: #3e8ede !important;
+}
+
+p.title.logo__title > span#app { 
+    /* make "aladin" name slightly bolder in the top-left "mast-aladin" in the navbar */
+    font-weight: 550 !important;
+}
 
 .navbar-brand {
     img {
@@ -76,7 +30,6 @@ div.prev-next-area > a.right-next > div.prev-next-info > p.prev-next-title {
         max-height: 1.7em !important;
     }
 }
-
 
 a.no-click {
     /* by default, sphinx renders images as links with the default target
@@ -88,143 +41,5 @@ a.no-click {
 img.outlined {
     /* thin outline around an image in the pydata sphinx book
     tip admonition header background. */
-    border: 3px solid #B4DBE8;
-}
-
-/* Main-content links */
-a {
-    color: var(--mast-main-link) !important;
-    text-decoration: underline;
-    text-underline-offset: 0.15em;
-}
-
-a:hover,
-a:focus {
-    color: var(--mast-main-link-hover) !important;
-}
-
-/* Previous / next page links */
-div.prev-next-area > a.left-prev > div.prev-next-info > p.prev-next-title,
-div.prev-next-area > a.right-next > div.prev-next-info > p.prev-next-title {
-    color: var(--mast-main-link) !important;
-}
-
-/* Keyboard focus indicator */
-a:focus-visible,
-button:focus-visible,
-.btn:focus-visible,
-.sd-btn:focus-visible {
-    outline: 3px solid var(--mast-focus);
-    outline-offset: 2px;
-}
-
-
-/* Sidebars: light-blue panel with orange links
-   .bd-sidebar-primary   = left navigation
-   .bd-sidebar-secondary = right-hand "On this page" */
-.bd-sidebar-primary,
-.bd-sidebar-secondary {
-    background-color: var(--mast-sidebar-bg) !important;
-}
-
-.bd-sidebar-primary {
-    border-right: 1px solid var(--mast-sidebar-border);
-}
-
-.bd-sidebar-secondary {
-    border-left: 1px solid var(--mast-sidebar-border);
-}
-
-.bd-sidebar-primary a,
-.bd-sidebar-secondary a,
-nav.bd-links a,
-#bd-toc-nav a,
-.bd-toc-nav a,
-.toctree-wrapper a {
-    color: var(--mast-sidebar-link) !important;
-    text-decoration: none;
-}
-
-.bd-sidebar-primary a:hover,
-.bd-sidebar-secondary a:hover,
-nav.bd-links a:hover,
-#bd-toc-nav a:hover,
-.bd-toc-nav a:hover,
-.toctree-wrapper a:hover {
-    color: var(--mast-sidebar-link-hover) !important;
-    text-decoration: underline;
-}
-
-html[data-theme] body,
-html[data-theme] .bd-container {
-    background-color: var(--mast-sidebar-bg) !important;
-}
-
-/* Section headings inside sidebars (e.g. "On this page") */
-.bd-sidebar-primary h1, .bd-sidebar-primary h2, .bd-sidebar-primary h3,
-.bd-sidebar-primary p.caption, .bd-sidebar-primary .caption-text,
-.bd-sidebar-secondary h1, .bd-sidebar-secondary h2, .bd-sidebar-secondary h3,
-.bd-sidebar-secondary .onthispage {
-    color: var(--mast-heading) !important;
-}
-
-/* Active entry: bold + left */
-.bd-sidebar-primary li.current > a,
-.bd-sidebar-primary a.current,
-.bd-sidebar-secondary a.active,
-.bd-sidebar-secondary li.active > a {
-    font-weight: 700;
-    box-shadow: inset 3px 0 0 var(--mast-active-bar);
-}
-
-/* Headers */
-h1, h2, h3, h4, h5, h6 {
-    color: var(--mast-heading) !important;
-}
-
-/* Backgrounds: */
-html[data-theme="light"] .bd-header,
-html[data-theme="light"] .bd-header-announcement,
-html[data-theme="light"] .bd-main,
-html[data-theme="light"] .bd-content,
-html[data-theme="light"] .bd-article-container,
-html[data-theme="light"] .bd-article {
-    background-color: #eef6fa !important;
-}
-
-/* Buttons */
-.btn,
-.sd-btn {
-    border-color: var(--mast-button-border) !important;
-}
-
-.sd-btn-primary,
-.btn-primary {
-    background-color: #1C455A !important;
-    border-color: #1C455A !important;
-    color: #B4DBE8 !important;
-    text-decoration: none;
-}
-
-.sd-btn-primary:hover,
-.btn-primary:hover {
-    background-color: #153648 !important;
-    border-color: #153648 !important;
-}
-
-html[data-theme="dark"] .sd-btn-primary,
-html[data-theme="dark"] .btn-primary {
-    background-color: #B4DBE8 !important;
-    border-color: #B4DBE8 !important;
-    color: #182A32 !important;
-}
-
-
-/* Dark mode body text */
-html[data-theme="dark"] body,
-html[data-theme="dark"] p,
-html[data-theme="dark"] li,
-html[data-theme="dark"] td,
-html[data-theme="dark"] th {
-    color: #FFFFFF !important;
+    border: 3px solid #d6ece1
 }
