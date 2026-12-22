@@ -162,20 +162,19 @@ html[data-theme] .bd-container {
 }
 
 /* Section headings inside sidebars (e.g. "On this page") */
-.bd-sidebar-primary h1, .bd-sidebar-primary h2, .bd-sidebar-primary h3,
+.bd-sidebar-primary h1, .bd-sidebar-primary h2, .bd-sidebar-primary h3, .bd-sidebar-primary h4,
 .bd-sidebar-primary p.caption, .bd-sidebar-primary .caption-text,
 .bd-sidebar-secondary h1, .bd-sidebar-secondary h2, .bd-sidebar-secondary h3,
 .bd-sidebar-secondary .onthispage {
-    color: var(--mast-heading) !important;
+    color: var(--mast-sidebar-link) !important;
 }
 
-/* Active entry: bold + left */
+/* Active entry: bold */
 .bd-sidebar-primary li.current > a,
 .bd-sidebar-primary a.current,
 .bd-sidebar-secondary a.active,
 .bd-sidebar-secondary li.active > a {
     font-weight: 700;
-    box-shadow: inset 3px 0 0 var(--mast-active-bar);
 }
 
 /* Headers */
